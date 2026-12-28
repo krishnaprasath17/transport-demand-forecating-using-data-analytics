@@ -1,0 +1,36 @@
+region,depot,fleet,scheduled,scheduled_share_pct
+Adyar,Adyar,196,184,93.88
+Adyar,Thiruvanmiyur,123,113,91.87
+Adyar,Mandaveli,77,65,84.42
+Adyar,Kannagi Nagar,52,46,88.46
+Adyar,Perumbakkam (EV),142,142,100.0
+Adyar,Semmencheri,43,40,93.02
+T Nagar,T Nagar,85,69,81.18
+T Nagar,Saidapet,103,96,93.2
+T Nagar,KK Nagar,203,180,88.67
+T Nagar,Adambakkam,83,72,86.75
+Chromepet,Alandur (EV),80,80,100.0
+Chromepet,Chromepet,160,142,88.75
+Chromepet,Tambaram,209,193,92.34
+Chromepet,Chromepet-II,91,85,93.41
+Chromepet,Kilambakkam,125,117,93.6
+Vadapalani,Kundrathur,40,36,90.0
+Vadapalani,Iyyappanthangal,145,135,93.1
+Vadapalani,Vadapalani,178,168,94.38
+Vadapalani,Poonamallee (EV),140,140,100.0
+Vadapalani,Koyambedu,176,164,93.18
+Ayanavaram,Central-I (EV),98,98,100.0
+Ayanavaram,Ayanavaram,121,113,93.39
+Ayanavaram,Perambur,132,122,92.42
+Ayanavaram,Basin Bridge,81,76,93.83
+Ayanavaram,Annanagar East,41,35,85.37
+Ayanavaram,Central-II (EV),50,50,100.0
+Ambattur,Annanagar,206,191,92.72
+Ambattur,Ambattur,160,148,92.5
+Ambattur,Avadi,196,168,85.71
+Ambattur,Vyasarpadi (EV),140,140,100.0
+Tondiarpet,Tondiarpet-I (EV),105,105,100.0
+Tondiarpet,Tondiarpet-II,141,130,92.2
+Tondiarpet,Ennore,95,84,88.42
+Tondiarpet,Madhavaram,158,149,94.3
+Tondiarpet,Padiyanallur,129,109,84.5

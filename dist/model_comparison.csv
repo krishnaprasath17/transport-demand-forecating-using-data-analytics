@@ -1,0 +1,6 @@
+model,cv_mae,cv_rmse,cv_mape,test_mae,test_rmse,test_mape
+Seasonal naive,617386,665598,6.57,611533,779341,5.86
+Recent daily mean,600339,744534,6.28,973164,1011335,9.37
+Damped seasonal growth,332706,390623,3.59,428765,558175,4.09
+Seasonal ridge (all post-2021),1384929,1459521,15.01,975745,1008055,9.55
+Seasonal ridge (latest 30m),887454,1017262,9.73,284517,406647,2.71
